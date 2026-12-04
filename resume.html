@@ -33,7 +33,64 @@
 
         <div class="text-center mb-4">
           <h1 class="fw-bold mb-0">Joshua Stanley</h1>
-          <p class="text-muted resume-tagline"></p>
+          <p class="text-muted resume-tagline">Computer Science student at CU Boulder &middot; Available for internships and full-time roles from June 2027</p>
+        </div>
+
+        <h3>Summary</h3>
+        <p>Computer Science student at CU Boulder (B.S. expected May 2028) with 10+ years of experience managing teams, budgets and business systems. Built a reinforcement-learning agent that learns to play Super Mario Bros. and the recommendation engine for a full-stack web app. Interested in software engineering, cybersecurity and AI.</p>
+
+        <h3>Education</h3>
+        <div class="resume-entry">
+          <div class="resume-entry-head">
+            <span class="resume-role">University of Colorado Boulder &mdash; B.S., Computer Science</span>
+            <span class="resume-dates">Jan 2026 – May 2028 (expected)</span>
+          </div>
+          <div class="resume-company">Coursework: Algorithms, Operating Systems, Software Development, Principles of Programming Languages, Cybersecurity, Introduction to Artificial Intelligence</div>
+        </div>
+        <div class="resume-entry">
+          <div class="resume-entry-head">
+            <span class="resume-role">University of Colorado Boulder &mdash; Undergraduate coursework</span>
+            <span class="resume-dates">2009 – 2012</span>
+          </div>
+        </div>
+
+        <h3>Projects</h3>
+        <div class="resume-entry">
+          <div class="resume-entry-head">
+            <span class="resume-role">Mario-Q: Reinforcement-Learning Agent for Super Mario Bros.</span>
+            <span class="resume-dates">Fall 2026</span>
+          </div>
+          <div class="resume-company">Python</div>
+          <ul>
+            <li>Built an agent that learns level 1-1 by trial and error, using tabular Q-learning (AIMA) on the real NES game running in an emulator (gym-super-mario-bros)</li>
+            <li>Designed an 11-feature state read from the console's RAM, reducing a 240&times;256-pixel game to about 3,500 discrete states a lookup table can learn</li>
+            <li>Went 2.3&times; further than random play on average across 10 seeds, and cleared the level's first pit in 48% of runs versus under 1% for random play</li>
+            <li>Ran 12 controlled tuning experiments, changing one setting at a time; wrote unit tests with fake environments and tools to replay and visualize the agent's runs</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-entry-head">
+            <span class="resume-role">GitGoodBooks: Book Discovery Web App</span>
+            <span class="resume-dates">Fall 2026</span>
+          </div>
+          <div class="resume-company">Node.js, Express, PostgreSQL, Docker &middot; <a href="https://github.com/Epion42/gitgoodbooks">GitHub</a></div>
+          <ul>
+            <li>One of six developers on a full-stack app that recommends books by genre-affinity scoring</li>
+            <li>Built the recommendation engine, user taste profiles, and the dismiss and follow features behind the homepage recommendations</li>
+            <li>Wrote the Google Books API integration with database caching, plus search, book detail, browse and genre pages, and ratings and reviews</li>
+            <li>Designed parts of the PostgreSQL schema and seed data; wrote route tests and worked through pull requests, CI linting and weekly releases</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-entry-head">
+            <span class="resume-role">Home Network Security Lab</span>
+            <span class="resume-dates">Ongoing</span>
+          </div>
+          <ul>
+            <li>Split my home network into separate environments by device type, set up traffic monitoring and self-auditing, and practice penetration testing against it</li>
+          </ul>
         </div>
 
         <h3>Professional Experience</h3>
@@ -41,14 +98,15 @@
         <div class="resume-entry">
           <div class="resume-entry-head">
             <span class="resume-role">Senior Manager</span>
-            <span class="resume-dates">June 2018 – Present</span>
+            <span class="resume-dates">June 2018 – May 2026</span>
           </div>
+          <div class="resume-company">Eyecare Center of Boulder</div>
           <ul>
-            <li>Lead a team of five employees; train all new employees of varying experience levels across all roles</li>
-            <li>Principal buyer in charge of identifying and selecting exceptional product and services and negotiating contracts with suppliers while maintaining a quarterly budget</li>
-            <li>Inventory management: maintaining minimum product thresholds across all inventories, forecasting and demand planning, perform critical inventory tasks to ensure the correct amounts of items are in stock</li>
-            <li>Maintain key partnerships with wholesale labs, manufacturers, and designers; evaluate suppliers to achieve cost-effective deals and maintain trust relationships</li>
-            <li>Technical management of CRM and EHR projects and maintenance; troubleshooting, local support, implementation of new features, etc.</li>
+            <li>Led and trained a team of five across all roles</li>
+            <li>Principal buyer: selected products and services, negotiated supplier contracts and managed a quarterly budget</li>
+            <li>Ran inventory forecasting and demand planning to keep stock at target levels</li>
+            <li>Owned the practice's CRM and EHR systems: rolled out new features, troubleshot issues and supported staff</li>
+            <li>Managed partnerships with wholesale labs, manufacturers and designers to secure cost-effective deals</li>
           </ul>
         </div>
 
@@ -57,10 +115,11 @@
             <span class="resume-role">General Manager</span>
             <span class="resume-dates">October 2015 – June 2018</span>
           </div>
+          <div class="resume-company">Eyecare Center of Boulder</div>
           <ul>
-            <li>Develop and implement improvements to existing operational procedures to maximize efficiency and cut operations costs; create, maintain, and modify existing standard operating processes</li>
-            <li>Leverage strong root cause analysis, troubleshooting, and creative problem-solving competencies to implement and optimize business processes and technology to save time, money, and resources</li>
-            <li>Successfully maintained exceptional customer relations and professional partnerships with supplier accounts by regularly evaluating competitive costs and production pipelines</li>
+            <li>Redesigned operating procedures to improve efficiency and cut costs; wrote and maintained the SOPs</li>
+            <li>Used root-cause analysis to improve processes and technology, saving time and money</li>
+            <li>Kept supplier partnerships strong by regularly reviewing costs and production timelines</li>
           </ul>
         </div>
 
@@ -71,9 +130,7 @@
           </div>
           <div class="resume-company">Eyecare Center of Boulder</div>
           <ul>
-            <li>Provide customer support, including primary contact for all questions, concerns, and order information while working with highly sensitive customer data</li>
-            <li>Expertly process orders, confirm pricing, and resolve discrepancies as they arise to reduce inefficiencies, correct errors, and deliver product as quickly and accurately as possible</li>
-            <li>Utilize optical prescription to educate and recommend specialized lens options, assist in the selection of frames, and coordinate frames with optical measurements</li>
+            <li>Primary customer contact for orders and issues, handling sensitive patient data; recommended lenses and frames from optical prescriptions</li>
           </ul>
         </div>
 
@@ -84,26 +141,30 @@
           </div>
           <div class="resume-company">Colorado Eye Gallery</div>
           <ul>
-            <li>Consistently deliver sales plan and company objectives through cultivating existing customer relationships and building new ones</li>
-            <li>Utilize optical prescription to educate and recommend specialized lens options, assist in the selection of frames, and coordinate frames with optical measurements</li>
+            <li>Met sales targets by keeping existing customers and winning new ones; fitted lenses and frames to optical prescriptions</li>
           </ul>
-        </div>
-
-        <h3>Education</h3>
-        <div class="resume-entry">
-          <div class="resume-entry-head">
-            <span class="resume-role">University of Colorado, Boulder, CO</span>
-            <span class="resume-dates">2009 – 2012</span>
-          </div>
-          <div class="resume-company">Relevant Coursework: MOS Certification</div>
         </div>
 
         <h3>Skills</h3>
         <div class="mb-4">
-          <span class="badge bg-danger me-2 mb-2">Microsoft Office</span>
+          <span class="badge bg-danger me-2 mb-2">Python</span>
+          <span class="badge bg-danger me-2 mb-2">JavaScript</span>
+          <span class="badge bg-danger me-2 mb-2">SQL</span>
+          <span class="badge bg-danger me-2 mb-2">HTML/CSS</span>
+          <span class="badge bg-danger me-2 mb-2">Bash</span>
+          <span class="badge bg-danger me-2 mb-2">Node.js</span>
+          <span class="badge bg-danger me-2 mb-2">Express</span>
+          <span class="badge bg-danger me-2 mb-2">PostgreSQL</span>
+          <span class="badge bg-danger me-2 mb-2">Docker</span>
+          <span class="badge bg-danger me-2 mb-2">Git/GitHub</span>
+          <span class="badge bg-danger me-2 mb-2">REST APIs</span>
+          <span class="badge bg-danger me-2 mb-2">NumPy</span>
+          <span class="badge bg-danger me-2 mb-2">pytest</span>
+          <span class="badge bg-danger me-2 mb-2">Linux</span>
+          <span class="badge bg-danger me-2 mb-2">Reinforcement Learning</span>
+          <span class="badge bg-danger me-2 mb-2">CRM/EHR Systems</span>
           <span class="badge bg-danger me-2 mb-2">VBA</span>
-          <span class="badge bg-danger me-2 mb-2">EHR Software</span>
-          <span class="badge bg-danger me-2 mb-2">CRM Software</span>
+          <span class="badge bg-danger me-2 mb-2">Microsoft Office (MOS)</span>
         </div>
 
         <div class="text-center mt-5">

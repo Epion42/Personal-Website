@@ -51,13 +51,29 @@
         <div class="accordion-item">
           <h2 class="accordion-header">
             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMario" aria-expanded="false" aria-controls="collapseMario">
-              Iterative AI
+              Mario-Q: An AI That Learns Super Mario Bros.
             </button>
           </h2>
           <div id="collapseMario" class="accordion-collapse collapse" data-bs-parent="#projectsAccordion">
             <div class="accordion-body">
               <img src="resources/img/mariobros.jpeg" class="img-fluid rounded mb-3" alt="AI is learning">
-              <p class="mb-0">For one of my classes, I have been experimenting and starting to build a very basic AI agent to learn to play Mario Bros. It is still very early stages, but I hope to be able to get the agent to autonomously play at least the first level of the original Mario Bros on NES. It will take a while and be a lot of work, but the challenge is exciting.</p>
+              <p>For my Intro to AI class, I built an agent that teaches itself to play level 1-1 of the original Super Mario Bros. on NES by trial and error, with no hand-coded strategy. It uses textbook Q-learning from the AIMA library, playing the real game in an emulator.</p>
+              <p>The hard part was that Q-learning stores what it learns in a lookup table, and a 240&times;256-pixel game has far too many possible screens for that. I designed a state of 11 features read straight from the console's memory (Mario's speed, the distance to the next enemy or pipe, whether there's a pit ahead, and so on). That shrinks the game to about 3,500 situations the agent can actually learn from.</p>
+              <p class="mb-0">After 12 rounds of tuning, the agent gets 2.3&times; further into the level than random button-mashing, clears the first pit in 48% of runs (random play almost never does), and occasionally reaches the flag.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBooks" aria-expanded="false" aria-controls="collapseBooks">
+              GitGoodBooks
+            </button>
+          </h2>
+          <div id="collapseBooks" class="accordion-collapse collapse" data-bs-parent="#projectsAccordion">
+            <div class="accordion-body">
+              <p>A community-driven book discovery site I built with a team of six for my Software Development class. It recommends books based on each reader's genre tastes, built with Node.js, Express, PostgreSQL and Docker.</p>
+              <p class="mb-0">I built the recommendation engine and taste profiles, the Google Books API integration, search, book pages, and ratings and reviews. <a href="https://github.com/Epion42/gitgoodbooks">See the code on GitHub</a>.</p>
             </div>
           </div>
         </div>
